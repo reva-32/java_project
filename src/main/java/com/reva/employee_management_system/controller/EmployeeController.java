@@ -30,4 +30,9 @@ public class EmployeeController {
     public Employee getById(@PathVariable Long id) {
         return service.getById(id);
     }
+
+    @GetMapping("/department/{id}")
+    public List<Employee> getByDepartment(@PathVariable Long id) {
+        return service.getByDepartment(id);
+    }
 }

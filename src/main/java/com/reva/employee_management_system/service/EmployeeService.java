@@ -27,4 +27,8 @@ public class EmployeeService {
         return repository.findById(id)
                 .orElseThrow(() -> new RuntimeException("Employee not found"));
     }
+
+    public List<Employee> getByDepartment(Long departmentId) {
+        return repository.findByDepartmentId(departmentId);
+    }
 }
